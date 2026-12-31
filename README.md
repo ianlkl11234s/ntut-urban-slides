@@ -36,6 +36,12 @@ pnpm build        # writes a static website to dist/
 
 For the folder layout, see the [source notes](docs/source-layout.md) (in Chinese).
 
+## How it works
+
+- **One set of pages, two languages:** two copies would drift apart. [Week 08](slides/week08/index.tsx) writes Chinese and English side by side. [Week 09](slides/week09/index.tsx) looks English up in a [dictionary](slides/week09/en.ts) keyed by the Chinese text. A missing line stays in Chinese and is recorded so it can be found.
+- **The English deck is a thin wrapper:** [`week08-en`](slides/week08-en/index.tsx) reuses the same pages and only forces the language to English, so a fix to a page reaches both.
+- **Live maps inside a slide:** in [Week 08](slides/week08/index.tsx), the map loads only on the page you are viewing and shows a still image until then. It takes no clicks until you choose to use it, so the keys keep turning pages. A link stands in for it in a PDF.
+
 ## Before you use it
 
 - **Video clips are not included** because the files are large. Those pages show a still image. Watch the videos online.
