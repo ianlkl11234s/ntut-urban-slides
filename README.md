@@ -1,68 +1,51 @@
-# 北科大「都市動態資料視覺化」課程簡報
+# Urban Dynamic Data Visualization: course slides
 
-NTUT · Urban Dynamic Data Visualization — slides for Week 08 and Week 09 (Traditional Chinese, with English versions).
+**Two three-hour classes on turning city data into moving maps, taught at National Taipei University of Technology (NTUT).**
 
-兩堂課（各 180 分鐘）的投影片原始碼，用 [open-slide](https://www.npmjs.com/package/@open-slide/core)（React，1920×1080）製作。
+The slides are web pages you can read online. Each class is available in Traditional Chinese and English. This repository holds their source code.
 
-## 線上觀看
+**English** · [繁體中文](README.zh-TW.md) · [Report a problem](https://github.com/ianlkl11234s/ntut-urban-slides/issues)
 
-| 簡報 | 中文 | English |
+[![A map of northern Taiwan from Mini Taiwan Pulse, one of the works shown in the slides](slides/week09/assets/cover-pulse.jpg)](https://ntut-deck.itsmigu.com/s/week09-en)
+
+## Read the slides
+
+| Class | English | 中文 |
 |---|---|---|
-| Week 08 · 第一堂：Concepts & Cases | [/s/week08](https://ntut-deck.itsmigu.com/s/week08) | [/s/week08-en](https://ntut-deck.itsmigu.com/s/week08-en) |
-| Week 09 · 第二堂：Practice & Build | [/s/week09](https://ntut-deck.itsmigu.com/s/week09) | [/s/week09-en](https://ntut-deck.itsmigu.com/s/week09-en) |
+| Week 08: Concepts and cases | [Open](https://ntut-deck.itsmigu.com/s/week08-en) | [開啟](https://ntut-deck.itsmigu.com/s/week08) |
+| Week 09: Practice and build | [Open](https://ntut-deck.itsmigu.com/s/week09-en) | [開啟](https://ntut-deck.itsmigu.com/s/week09) |
 
-方向鍵翻頁，按 `L` 切換中英文。網址加 `?p=N` 可以直接跳到第 N 頁。
+Use the arrow keys to turn pages. Press `L` to switch language. Add `?p=N` to the address to open page N.
 
-## 內容
+## What the classes cover
 
-**Week 09 · Practice & Build**
+- **Week 08:** how to think about a city as a system, go from a question to data, think with pictures, find insights and show change over time. It ends with two cases: street trees and river bridges.
+- **Week 09:** the parts of a web map, a live demo, seven steps to build one, how to make decisions with AI, a six-stage demo with population and bus data, and student practice. The appendices collect example works and common interface features.
 
-1. 圖台元素：一張 GIS 圖台由哪些部分組成、探索資料的基本流程
-2. 實機展示：Mini Taiwan Pulse
-3. 細部解析：做一個圖台的七個步驟（底圖與框架 → 資料來源 → 資料檢查 → 量級與格式 → 上架 → 畫法 → 上線），含地圖引擎怎麼選
-4. 和 AI 協作：比較 → 跟 AI 討論 → 聚焦決策
-5. 六階段 Demo：人口（靜態）與公車（動態）
-6. 學員實作
-7. 延伸：Ask the Map、Dashboard、Data Art、System Presentation
+## Run it yourself
 
-附錄 A 是案例參考集，附錄 B 是 WebGIS 介面功能清單（八大類）。
-
-**Week 08 · Concepts & Cases**：開場 → 系統思考 → 從問題到資料 → 視覺思考 → 洞察 → 動態資料，最後用行道樹與跨河橋梁兩個案例收尾。
-
-## 自己跑起來
+The slides are built with open-slide (`@open-slide/core`), a slide tool that uses React. You need Node.js and [pnpm](https://pnpm.io).
 
 ```bash
+git clone https://github.com/ianlkl11234s/ntut-urban-slides.git
+cd ntut-urban-slides
 pnpm install
-pnpm dev          # 開終端機顯示的網址，加上 /s/week09
-pnpm build        # 輸出靜態網站到 dist/
+pnpm dev          # open the address shown, then add /s/week09-en
+pnpm build        # writes a static website to dist/
 ```
 
-## 目錄
+For the folder layout, see the [source notes](docs/source-layout.md) (in Chinese).
 
-```
-slides/
-  week08/       第一堂（中英文寫在同一份，.zh / .en span）
-  week08-en/    英文版入口，直接沿用 week08 的頁面
-  week09/       第二堂；中文包在 <Z>，英文由 en.ts 字典對照產生
-  week09-en/    英文版入口，直接沿用 week09 的頁面
-themes/
-  ntut-urban.md 視覺風格說明（色票、字級、版型），附可執行的 demo
-```
+## Before you use it
 
-## 沒有收錄的部分
+- **Video clips are not included** because the files are large. Those pages show a still image. Watch the videos online.
+- **The lecturer's script is not included.**
+- **Most pictures show the lecturer's own work**, such as [Mini Taiwan Pulse](https://mini-taiwan-pulse.itsmigu.com/) and [Flight Arc](https://flight-arc.itsmigu.com/). Sources and licenses of open data are written on the slides.
 
-- **講者備註**：和線上版一樣拿掉了，`notes` 都是空的。
-- **錄影片段（mp4）**：檔案太大沒有放進來，程式裡的影片來源改成空字串，畫面會停在 poster 圖。要看影片請到上面的線上版。
+## License
 
-## 作品與資料
+This repository doesn't have a license yet. You can read the code, but please [ask first](https://github.com/ianlkl11234s/ntut-urban-slides/issues) if you want to reuse it.
 
-簡報畫面多數取自講者的作品：
+---
 
-- [Mini Taiwan Pulse](https://mini-taiwan-pulse.itsmigu.com/)：台灣交通、人口、環境等圖層的動態地圖
-- [Flight Arc](https://flight-arc.itsmigu.com/)：航班光軌視覺化
-
-各頁使用的開放資料，來源與授權都標在投影片上。
-
-## 聯絡
-
-有問題都可以敲我：[GitHub](https://github.com/ianlkl11234s) · [Threads](https://www.threads.com/@ianlkl1314) · [LinkedIn](https://www.linkedin.com/in/min-hung-cheng-651802117/)
+A personal project by Migu. Say hello on [Threads](https://www.threads.com/@ianlkl1314).
